@@ -1,0 +1,12 @@
+# Python packages needed to run the notebooks in data/
+# Install with:  pip install -r requirements.txt
+# Tested with Python 3.13 and the versions in brackets.
+
+pandas>=2.0         # (3.0.5)  tables
+numpy>=1.24         # (2.5.3)  numbers
+scipy>=1.10         # (1.18.1) t-distribution for p-values
+statsmodels>=0.14   # (0.15.0) regressions and tests (OLS, ADF, White, Breusch-Godfrey, RESET)
+matplotlib>=3.7     # (3.11.2) figures
+openpyxl>=3.1       # (3.1.5)  reads USMPD.xlsx
+jupyter>=1.0        # runs the .ipynb notebooks
+ipykernel>=6.0      # lets VS Code run notebooks
