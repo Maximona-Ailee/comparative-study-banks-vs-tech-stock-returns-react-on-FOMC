@@ -41,7 +41,7 @@ data/
 
 ## How to run
 
-Full step-by-step instructions for beginners are in **INSTRUCTIONS.txt** (also as a PDF). In short:
+Full step-by-step instructions for beginners are in **INSTRUCTIONS.txt** . In short:
 
 ```bash
 pip install -r requirements.txt
