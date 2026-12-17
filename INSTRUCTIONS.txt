@@ -1,0 +1,101 @@
+# How Bank and Technology Stock Returns React to Federal Reserve Interest Rate Surprises
+HOW TO RUN THE CODE OF THIS PROJECT
+=====================================================================
+WHAT YOU NEED
+1. Python 3.11 or newer      https://www.python.org/downloads/
+2. VS Code                   https://code.visualstudio.com/
+3. This project's folder     (GitHub: green "Code" button > "Download ZIP",
+                              then unzip it)
+
+STEP 1  Install Python
+---------------------------------------------------------------------
+Run the Python installer.
+Windows: on the FIRST screen tick "Add python.exe to PATH", then
+"Install Now".
+Mac: run the installer with the default settings.
+ 
+ 
+STEP 2  Install VS Code and two extensions
+---------------------------------------------------------------------
+Install VS Code and open it. Click the Extensions icon on the left
+(four small squares). Search for "Python" and click Install. Then
+search for "Jupyter" and click Install. Both are by Microsoft.
+ 
+ 
+STEP 3  Open the project folder
+---------------------------------------------------------------------
+In VS Code: File > Open Folder... and choose the unzipped project
+folder (the one that contains README.md and the folder "data").
+ 
+ 
+STEP 4  Install the packages (once)
+---------------------------------------------------------------------
+In VS Code: Terminal > New Terminal. A box opens at the bottom.
+Type this line and press Enter:
+ 
+    pip install -r requirements.txt
+ 
+Mac: if "pip" is not found, type  pip3 install -r requirements.txt
+Wait until it stops printing. Red text at the very end means it failed;
+see "If something goes wrong" below.
+ 
+ 
+STEP 5  Run the notebooks, in this order
+---------------------------------------------------------------------
+All four notebooks are in the folder "data". Open each one, then click
+"Run All" at the top of the notebook. The first time, VS Code asks you
+to "Select Kernel": choose "Python Environments" and then the Python
+you installed in step 1.
+ 
+  Order  Notebook          What it does                          Time
+  -----  ----------------  ------------------------------------  --------
+  1      clean.ipynb       cleans the raw data                   < 1 min
+  2      eda.ipynb         first look: tables and figures        < 1 min
+  3      stage1.ipynb      normal and abnormal returns           1-3 min
+  4      stage2.ipynb      tests of H1-H3, checks, robustness    < 1 min
+ 
+Always run them in this order: each one uses files the one before it
+saved. eda.ipynb can be skipped if you only want the results.
+ 
+ 
+STEP 6  Check that it worked
+---------------------------------------------------------------------
+After all four notebooks:
+- data/clean/    holds returns_daily.csv and events.csv
+- data/results/  holds stage1_*.csv and stage2_*.csv
+- data/figures/  holds the figures (.png)
+ 
+Open data/results/stage2_main.csv. In column "b" (the slope), the
+first three rows should show:
+  CER, H2 Banks:        -1.5184
+  CER, H1 Tech:         -1.4642
+  CER, H3 Tech - Banks:  0.0542
+If you see these numbers, everything ran correctly.
+ 
+ 
+IF SOMETHING GOES WRONG
+---------------------------------------------------------------------
+Read the LAST line of the red error message.
+ 
+  FileNotFoundError
+      VS Code opened the wrong folder, or the notebooks were run out of
+      order. Open the project folder (step 3) and run from clean.ipynb.
+ 
+  ModuleNotFoundError: No module named '...'
+      A package is missing. Repeat step 4.
+ 
+  "pip" is not recognized
+      Python was installed without "Add to PATH". Reinstall Python and
+      tick that box (step 1), or type  python -m pip install -r requirements.txt
+ 
+  NameError
+      A cell was run before the cells above it. Use "Run All".
+ 
+  TypeError: ... unexpected keyword argument 'result_object'
+      Your statsmodels is older. Run  pip install --upgrade statsmodels
+ 
+ 
+WHERE TO FIND MORE
+---------------------------------------------------------------------
+README.md explains the research question, the method, which notebook
+makes which result, and the data sources.
