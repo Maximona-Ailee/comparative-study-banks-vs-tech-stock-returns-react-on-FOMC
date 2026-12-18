@@ -77,7 +77,7 @@ All notebooks use paths relative to the `data/` folder, so open that folder (or 
 The data belong to their providers and are included only so the code runs; cite the sources above if you use them.
 
 ## Disclaimer
-This project is only for educational and research purpose only. It does not constitute financial or investment advice, nor does it recommend buying, selling, or trading any financial assets. Do not use its output as the bias for real😭
+This project is only for educational and research purpose only. It does not constitute financial or investment advice, nor does it recommend buying, selling, or trading any financial assets. Do not use its output as the bias for real
 -world investment decision.
 
 ## License
