@@ -81,5 +81,7 @@ This project is only for educational and research purpose only. It does not cons
 -world investment decision.
 
 ## License
-
-Code: MIT (see `LICENSE`). Data: see the providers' terms above.
+All rights reserved. This is an educational project, shared only for examination.
+The data files come from third-party sources (Kenneth French Data Library, the
+SF Fed US Monetary Policy Event-Study Database, NBER) and remain under the terms
+of those sources.
